@@ -1,0 +1,6 @@
+Generate a fully self-contained HTML file with inline CSS and JavaScript. 
+The code must not depend on any external files, CDNs, or frameworks. 
+It should include <html>, <head>, <body>, <style>, and <script> tags, 
+and be directly runnable by saving it as an .html file and opening it in a browser. 
+Use vanilla HTML, CSS, and JavaScript only. 
+Example: a playable Snake game with arrow key controls and score tracking.
